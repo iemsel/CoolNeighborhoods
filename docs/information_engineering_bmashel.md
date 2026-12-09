@@ -1,4 +1,4 @@
-# Information Engineering – Person 2
+# Information Engineering – Masha Bohomolova (bmashel)
 
 Sections for the Data Assessment (document 2), part **Information Engineering**:
 
