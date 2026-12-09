@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="800" viewBox="0 0 1230 800" font-family="Arial, Helvetica, sans-serif">
+<rect width="1230" height="800" fill="#ffffff"/>
+<rect x="40" y="30" width="250" height="126" fill="#dcf5d3" stroke="#555" stroke-width="1.2"/>
+<rect x="40" y="30" width="250" height="30" fill="#c6dbb5" stroke="#555" stroke-width="1.2"/>
+<text x="165.0" y="50" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">neighbourhood</text>
+<line x1="80" y1="60" x2="80" y2="156" stroke="#555" stroke-width="1.2"/>
+<text x="50" y="84" font-size="12.5" font-weight="bold" fill="#222">PK</text>
+<text x="90" y="84" font-size="12.5" font-weight="bold" fill="#222">neighbourhood_id</text>
+<text x="90" y="104" font-size="12.5" fill="#222">name</text>
+<text x="90" y="124" font-size="12.5" fill="#222">type (inner city / green / poor)</text>
+<text x="90" y="144" font-size="12.5" fill="#222">cbs_code</text>
+<rect x="340" y="30" width="250" height="206" fill="#dcf5d3" stroke="#555" stroke-width="1.2"/>
+<rect x="340" y="30" width="250" height="30" fill="#c6dbb5" stroke="#555" stroke-width="1.2"/>
+<text x="465.0" y="50" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">location</text>
+<line x1="380" y1="60" x2="380" y2="236" stroke="#555" stroke-width="1.2"/>
+<text x="350" y="84" font-size="12.5" font-weight="bold" fill="#222">PK</text>
+<text x="390" y="84" font-size="12.5" font-weight="bold" fill="#222">location_id</text>
+<text x="350" y="104" font-size="12.5" font-weight="bold" fill="#222">FK</text>
+<text x="390" y="104" font-size="12.5" fill="#222">neighbourhood_id</text>
+<text x="390" y="124" font-size="12.5" fill="#222">latitude</text>
+<text x="390" y="144" font-size="12.5" fill="#222">longitude</text>
+<text x="390" y="164" font-size="12.5" fill="#222">tree_cover_pct</text>
+<text x="390" y="184" font-size="12.5" fill="#222">paved_surface_pct</text>
+<text x="390" y="204" font-size="12.5" fill="#222">building_density</text>
+<text x="390" y="224" font-size="12.5" fill="#222">distance_to_water_m</text>
+<rect x="640" y="30" width="250" height="166" fill="#f0dccd" stroke="#555" stroke-width="1.2"/>
+<rect x="640" y="30" width="250" height="30" fill="#dcc3b3" stroke="#555" stroke-width="1.2"/>
+<text x="765.0" y="50" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">building</text>
+<line x1="680" y1="60" x2="680" y2="196" stroke="#555" stroke-width="1.2"/>
+<text x="650" y="84" font-size="12.5" font-weight="bold" fill="#222">PK</text>
+<text x="690" y="84" font-size="12.5" font-weight="bold" fill="#222">building_id</text>
+<text x="650" y="104" font-size="12.5" font-weight="bold" fill="#222">FK</text>
+<text x="690" y="104" font-size="12.5" fill="#222">location_id</text>
+<text x="690" y="124" font-size="12.5" fill="#222">building_year</text>
+<text x="690" y="144" font-size="12.5" fill="#222">insulation_label</text>
+<text x="690" y="164" font-size="12.5" fill="#222">floor</text>
+<text x="690" y="184" font-size="12.5" fill="#222">window_orientation</text>
+<rect x="940" y="30" width="250" height="126" fill="#f0dccd" stroke="#555" stroke-width="1.2"/>
+<rect x="940" y="30" width="250" height="30" fill="#dcc3b3" stroke="#555" stroke-width="1.2"/>
+<text x="1065.0" y="50" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">resident</text>
+<line x1="980" y1="60" x2="980" y2="156" stroke="#555" stroke-width="1.2"/>
+<text x="950" y="84" font-size="12.5" font-weight="bold" fill="#222">PK</text>
+<text x="990" y="84" font-size="12.5" font-weight="bold" fill="#222">resident_id</text>
+<text x="950" y="104" font-size="12.5" font-weight="bold" fill="#222">FK</text>
+<text x="990" y="104" font-size="12.5" fill="#222">building_id</text>
+<text x="990" y="124" font-size="12.5" fill="#222">consent_given</text>
+<text x="990" y="144" font-size="12.5" fill="#222">consent_date</text>
+<rect x="40" y="300" width="250" height="146" fill="#fdf1c7" stroke="#555" stroke-width="1.2"/>
+<rect x="40" y="300" width="250" height="30" fill="#ecdcaa" stroke="#555" stroke-width="1.2"/>
+<text x="165.0" y="320" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">intervention</text>
+<line x1="80" y1="330" x2="80" y2="446" stroke="#555" stroke-width="1.2"/>
+<text x="50" y="354" font-size="12.5" font-weight="bold" fill="#222">PK</text>
+<text x="90" y="354" font-size="12.5" font-weight="bold" fill="#222">intervention_id</text>
+<text x="50" y="374" font-size="12.5" font-weight="bold" fill="#222">FK</text>
+<text x="90" y="374" font-size="12.5" fill="#222">location_id</text>
+<text x="90" y="394" font-size="12.5" fill="#222">type (greening / shading)</text>
+<text x="90" y="414" font-size="12.5" fill="#222">start_date</text>
+<text x="90" y="434" font-size="12.5" fill="#222">area_m2</text>
+<rect x="340" y="300" width="250" height="146" fill="#dff1fb" stroke="#555" stroke-width="1.2"/>
+<rect x="340" y="300" width="250" height="30" fill="#c9dbe6" stroke="#555" stroke-width="1.2"/>
+<text x="465.0" y="320" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">sensor</text>
+<line x1="380" y1="330" x2="380" y2="446" stroke="#555" stroke-width="1.2"/>
+<text x="350" y="354" font-size="12.5" font-weight="bold" fill="#222">PK</text>
+<text x="390" y="354" font-size="12.5" font-weight="bold" fill="#222">sensor_ID</text>
+<text x="580" y="354" text-anchor="end" font-size="13" font-weight="bold" fill="#2f855a">&#10003;</text>
+<text x="350" y="374" font-size="12.5" font-weight="bold" fill="#222">FK</text>
+<text x="390" y="374" font-size="12.5" fill="#222">location_id</text>
+<text x="350" y="394" font-size="12.5" font-weight="bold" fill="#222">FK</text>
+<text x="390" y="394" font-size="12.5" fill="#222">building_id (null = outdoor)</text>
+<text x="390" y="414" font-size="12.5" fill="#222">sensor_type (indoor / outdoor)</text>
+<text x="390" y="434" font-size="12.5" fill="#222">mounting (tree / lantern)</text>
+<rect x="640" y="300" width="250" height="186" fill="#dff1fb" stroke="#555" stroke-width="1.2"/>
+<rect x="640" y="300" width="250" height="30" fill="#c9dbe6" stroke="#555" stroke-width="1.2"/>
+<text x="765.0" y="320" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">measurement</text>
+<line x1="680" y1="330" x2="680" y2="486" stroke="#555" stroke-width="1.2"/>
+<text x="650" y="354" font-size="12.5" font-weight="bold" fill="#222">PK</text>
+<text x="690" y="354" font-size="12.5" font-weight="bold" fill="#222">measurement_id</text>
+<text x="650" y="374" font-size="12.5" font-weight="bold" fill="#222">FK</text>
+<text x="690" y="374" font-size="12.5" fill="#222">sensor_ID</text>
+<text x="880" y="374" text-anchor="end" font-size="13" font-weight="bold" fill="#2f855a">&#10003;</text>
+<text x="690" y="394" font-size="12.5" fill="#222">Message Timestamp</text>
+<text x="880" y="394" text-anchor="end" font-size="13" font-weight="bold" fill="#2f855a">&#10003;</text>
+<text x="690" y="414" font-size="12.5" fill="#222">Temperature1</text>
+<text x="880" y="414" text-anchor="end" font-size="13" font-weight="bold" fill="#2f855a">&#10003;</text>
+<text x="690" y="434" font-size="12.5" fill="#222">Humidity1</text>
+<text x="880" y="434" text-anchor="end" font-size="13" font-weight="bold" fill="#2f855a">&#10003;</text>
+<text x="690" y="454" font-size="12.5" fill="#222">Pressure1</text>
+<text x="880" y="454" text-anchor="end" font-size="13" font-weight="bold" fill="#2f855a">&#10003;</text>
+<text x="690" y="474" font-size="12.5" fill="#222">BatteryVoltage</text>
+<text x="880" y="474" text-anchor="end" font-size="13" font-weight="bold" fill="#2f855a">&#10003;</text>
+<rect x="940" y="300" width="250" height="186" fill="#f5dcf7" stroke="#555" stroke-width="1.2"/>
+<rect x="940" y="300" width="250" height="30" fill="#dcc6e0" stroke="#555" stroke-width="1.2"/>
+<text x="1065.0" y="320" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">weather_observation</text>
+<line x1="980" y1="330" x2="980" y2="486" stroke="#555" stroke-width="1.2"/>
+<text x="950" y="354" font-size="12.5" font-weight="bold" fill="#222">PK</text>
+<text x="990" y="354" font-size="12.5" font-weight="bold" fill="#222">observation_id</text>
+<text x="990" y="374" font-size="12.5" fill="#222">station (KNMI Vlissingen)</text>
+<text x="990" y="394" font-size="12.5" fill="#222">timestamp</text>
+<text x="990" y="414" font-size="12.5" fill="#222">air_temperature</text>
+<text x="990" y="434" font-size="12.5" fill="#222">solar_radiation</text>
+<text x="990" y="454" font-size="12.5" fill="#222">wind_speed</text>
+<text x="990" y="474" font-size="12.5" fill="#222">precipitation</text>
+<rect x="340" y="560" width="250" height="166" fill="#fdf1c7" stroke="#555" stroke-width="1.2"/>
+<rect x="340" y="560" width="250" height="30" fill="#ecdcaa" stroke="#555" stroke-width="1.2"/>
+<text x="465.0" y="580" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">prediction</text>
+<line x1="380" y1="590" x2="380" y2="726" stroke="#555" stroke-width="1.2"/>
+<text x="350" y="614" font-size="12.5" font-weight="bold" fill="#222">PK</text>
+<text x="390" y="614" font-size="12.5" font-weight="bold" fill="#222">prediction_id</text>
+<text x="350" y="634" font-size="12.5" font-weight="bold" fill="#222">FK</text>
+<text x="390" y="634" font-size="12.5" fill="#222">sensor_ID</text>
+<text x="390" y="654" font-size="12.5" fill="#222">prediction_time</text>
+<text x="390" y="674" font-size="12.5" fill="#222">horizon_hours</text>
+<text x="390" y="694" font-size="12.5" fill="#222">predicted_category</text>
+<text x="390" y="714" font-size="12.5" fill="#222">probability</text>
+<rect x="640" y="560" width="250" height="146" fill="#fdf1c7" stroke="#555" stroke-width="1.2"/>
+<rect x="640" y="560" width="250" height="30" fill="#ecdcaa" stroke="#555" stroke-width="1.2"/>
+<text x="765.0" y="580" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">heat_stress_label</text>
+<line x1="680" y1="590" x2="680" y2="706" stroke="#555" stroke-width="1.2"/>
+<text x="650" y="614" font-size="12.5" font-weight="bold" fill="#222">PK</text>
+<text x="690" y="614" font-size="12.5" font-weight="bold" fill="#222">label_id</text>
+<text x="650" y="634" font-size="12.5" font-weight="bold" fill="#222">FK</text>
+<text x="690" y="634" font-size="12.5" fill="#222">measurement_id</text>
+<text x="690" y="654" font-size="12.5" fill="#222">utci (+ KNMI wind, radiation)</text>
+<text x="690" y="674" font-size="12.5" fill="#222">humidex (temporary proxy)</text>
+<text x="690" y="694" font-size="12.5" fill="#222">category (TARGET)</text>
+<path d="M290,80 L340,80" fill="none" stroke="#555" stroke-width="1.4"/>
+<line x1="304.0" y1="87.0" x2="304.0" y2="73.0" stroke="#555" stroke-width="1.4"/>
+<line x1="324.0" y1="80.0" x2="340.0" y2="88.0" stroke="#555" stroke-width="1.4"/>
+<line x1="324.0" y1="80.0" x2="340.0" y2="80.0" stroke="#555" stroke-width="1.4"/>
+<line x1="324.0" y1="80.0" x2="340.0" y2="72.0" stroke="#555" stroke-width="1.4"/>
+<path d="M590,80 L640,80" fill="none" stroke="#555" stroke-width="1.4"/>
+<line x1="604.0" y1="87.0" x2="604.0" y2="73.0" stroke="#555" stroke-width="1.4"/>
+<line x1="624.0" y1="80.0" x2="640.0" y2="88.0" stroke="#555" stroke-width="1.4"/>
+<line x1="624.0" y1="80.0" x2="640.0" y2="80.0" stroke="#555" stroke-width="1.4"/>
+<line x1="624.0" y1="80.0" x2="640.0" y2="72.0" stroke="#555" stroke-width="1.4"/>
+<path d="M890,80 L940,80" fill="none" stroke="#555" stroke-width="1.4"/>
+<line x1="904.0" y1="87.0" x2="904.0" y2="73.0" stroke="#555" stroke-width="1.4"/>
+<line x1="924.0" y1="80.0" x2="940.0" y2="88.0" stroke="#555" stroke-width="1.4"/>
+<line x1="924.0" y1="80.0" x2="940.0" y2="80.0" stroke="#555" stroke-width="1.4"/>
+<line x1="924.0" y1="80.0" x2="940.0" y2="72.0" stroke="#555" stroke-width="1.4"/>
+<path d="M440,236 L440,300" fill="none" stroke="#555" stroke-width="1.4"/>
+<line x1="433.0" y1="250.0" x2="447.0" y2="250.0" stroke="#555" stroke-width="1.4"/>
+<line x1="440.0" y1="284.0" x2="432.0" y2="300.0" stroke="#555" stroke-width="1.4"/>
+<line x1="440.0" y1="284.0" x2="440.0" y2="300.0" stroke="#555" stroke-width="1.4"/>
+<line x1="440.0" y1="284.0" x2="448.0" y2="300.0" stroke="#555" stroke-width="1.4"/>
+<path d="M720,196 L720,268 L550,268 L550,300" fill="none" stroke="#555" stroke-width="1.4"/>
+<line x1="713.0" y1="208.0" x2="727.0" y2="208.0" stroke="#555" stroke-width="1.4"/>
+<circle cx="720.0" cy="220.0" r="5" fill="#fff" stroke="#555" stroke-width="1.4"/>
+<line x1="550.0" y1="284.0" x2="542.0" y2="300.0" stroke="#555" stroke-width="1.4"/>
+<line x1="550.0" y1="284.0" x2="550.0" y2="300.0" stroke="#555" stroke-width="1.4"/>
+<line x1="550.0" y1="284.0" x2="558.0" y2="300.0" stroke="#555" stroke-width="1.4"/>
+<path d="M362,236 L362,252 L165,252 L165,300" fill="none" stroke="#555" stroke-width="1.4"/>
+<line x1="355.0" y1="250.0" x2="369.0" y2="250.0" stroke="#555" stroke-width="1.4"/>
+<line x1="165.0" y1="284.0" x2="157.0" y2="300.0" stroke="#555" stroke-width="1.4"/>
+<line x1="165.0" y1="284.0" x2="165.0" y2="300.0" stroke="#555" stroke-width="1.4"/>
+<line x1="165.0" y1="284.0" x2="173.0" y2="300.0" stroke="#555" stroke-width="1.4"/>
+<path d="M590,372 L640,372" fill="none" stroke="#555" stroke-width="1.4"/>
+<line x1="604.0" y1="379.0" x2="604.0" y2="365.0" stroke="#555" stroke-width="1.4"/>
+<line x1="624.0" y1="372.0" x2="640.0" y2="380.0" stroke="#555" stroke-width="1.4"/>
+<line x1="624.0" y1="372.0" x2="640.0" y2="372.0" stroke="#555" stroke-width="1.4"/>
+<line x1="624.0" y1="372.0" x2="640.0" y2="364.0" stroke="#555" stroke-width="1.4"/>
+<path d="M890,372 L940,372" fill="none" stroke="#555" stroke-width="1.4"/>
+<line x1="906.0" y1="372.0" x2="890.0" y2="364.0" stroke="#555" stroke-width="1.4"/>
+<line x1="906.0" y1="372.0" x2="890.0" y2="372.0" stroke="#555" stroke-width="1.4"/>
+<line x1="906.0" y1="372.0" x2="890.0" y2="380.0" stroke="#555" stroke-width="1.4"/>
+<line x1="926.0" y1="365.0" x2="926.0" y2="379.0" stroke="#555" stroke-width="1.4"/>
+<path d="M765,486 L765,560" fill="none" stroke="#555" stroke-width="1.4"/>
+<line x1="758.0" y1="496.0" x2="772.0" y2="496.0" stroke="#555" stroke-width="1.4"/>
+<line x1="758.0" y1="502.0" x2="772.0" y2="502.0" stroke="#555" stroke-width="1.4"/>
+<line x1="772.0" y1="550.0" x2="758.0" y2="550.0" stroke="#555" stroke-width="1.4"/>
+<line x1="772.0" y1="544.0" x2="758.0" y2="544.0" stroke="#555" stroke-width="1.4"/>
+<path d="M465,446 L465,560" fill="none" stroke="#555" stroke-width="1.4"/>
+<line x1="458.0" y1="460.0" x2="472.0" y2="460.0" stroke="#555" stroke-width="1.4"/>
+<line x1="465.0" y1="544.0" x2="457.0" y2="560.0" stroke="#555" stroke-width="1.4"/>
+<line x1="465.0" y1="544.0" x2="465.0" y2="560.0" stroke="#555" stroke-width="1.4"/>
+<line x1="465.0" y1="544.0" x2="473.0" y2="560.0" stroke="#555" stroke-width="1.4"/>
+<rect x="940" y="560" width="250" height="200" fill="#fafafa" stroke="#bbb"/>
+<text x="952" y="582" font-size="13" font-weight="bold" fill="#222">Legend</text>
+<text x="956" y="604" font-size="13" font-weight="bold" fill="#2f855a">&#10003;</text><text x="980" y="604" font-size="12" fill="#222">column in received dataset</text>
+<text x="980" y="626" font-size="12" fill="#222">no mark = needed, not available</text>
+<line x1="952" y1="646" x2="974" y2="646" stroke="#555" stroke-width="1.4"/>
+<line x1="960" y1="639" x2="960" y2="653" stroke="#555" stroke-width="1.4"/>
+<text x="984" y="650" font-size="12" fill="#222">exactly one</text>
+<line x1="952" y1="670" x2="974" y2="670" stroke="#555" stroke-width="1.4"/>
+<line x1="958" y1="670" x2="974" y2="678" stroke="#555" stroke-width="1.4"/>
+<line x1="958" y1="670" x2="974" y2="670" stroke="#555" stroke-width="1.4"/>
+<line x1="958" y1="670" x2="974" y2="662" stroke="#555" stroke-width="1.4"/>
+<text x="984" y="674" font-size="12" fill="#222">many</text>
+<line x1="952" y1="694" x2="974" y2="694" stroke="#555" stroke-width="1.4"/>
+<line x1="962" y1="687" x2="962" y2="701" stroke="#555" stroke-width="1.4"/>
+<circle cx="950" cy="694" r="5" fill="#fff" stroke="#555" stroke-width="1.4"/>
+<text x="984" y="698" font-size="12" fill="#222">zero or one</text>
+<rect x="952" y="713" width="14" height="14" fill="#dff1fb" stroke="#555"/>
+<text x="971" y="724" font-size="11" fill="#222">sensor data</text>
+<rect x="1032" y="713" width="14" height="14" fill="#dcf5d3" stroke="#555"/>
+<text x="1051" y="724" font-size="11" fill="#222">location</text>
+<rect x="1112" y="713" width="14" height="14" fill="#f0dccd" stroke="#555"/>
+<text x="1131" y="724" font-size="11" fill="#222">home</text>
+<rect x="952" y="733" width="14" height="14" fill="#f5dcf7" stroke="#555"/>
+<text x="971" y="744" font-size="11" fill="#222">KNMI</text>
+<rect x="1032" y="733" width="14" height="14" fill="#fdf1c7" stroke="#555"/>
+<text x="1051" y="744" font-size="11" fill="#222">target / output</text>
+<text x="40" y="784" font-size="12" fill="#555">Figure 8. Entity Relationship Diagram – Cool Neighbourhoods (Masha Bohomolova)</text>
+</svg>
